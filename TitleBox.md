@@ -6,12 +6,12 @@
   It supports dynamic inputs for background color, border color, and text color,
   allowing easy customization to fit various design needs.
  
-  ### Inputs:
+  Inputs:
   - `backgroundColor`: A string value that sets the background color of the title box.
   - `borderColor`: A string value that sets the border color of the title box.
   - `textColor`: A string value that sets the color of the text within the title box.
  
-  ### Example:
+  Example:
   ```html
   <app-titlebox [backgroundColor]="'lightblue'" [borderColor]="'darkblue'" [textColor]="'white'">
     Here is some text!
